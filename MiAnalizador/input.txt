@@ -1,0 +1,6 @@
+x = 5;
+console.log(x);
+
+do {
+    x = x - 1;
+} while (x);

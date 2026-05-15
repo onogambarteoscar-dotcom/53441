@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ANTLR4: Interpret Input",
+            "type": "antlr-debug",
+            "request": "launch",
+            "input": "${workspaceFolder}/MiAnalizador/input.txt",
+            "grammar": "${workspaceFolder}/MiAnalizador/MiAnalizador.g4",
+            "startRule": "program",
+            "printParseTree": true,
+            "visualParseTree": true
+        }
+    ]
+}
